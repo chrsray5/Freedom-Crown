@@ -13,3 +13,28 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Secondary domain: send freedomcrownwhiskey.com (and www) to the main domain.
+[[redirects]]
+  from = "https://freedomcrownwhiskey.com/*"
+  to = "https://freedomcrownbourbon.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.freedomcrownwhiskey.com/*"
+  to = "https://freedomcrownbourbon.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://freedomcrownwhiskey.com/*"
+  to = "https://freedomcrownbourbon.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.freedomcrownwhiskey.com/*"
+  to = "https://freedomcrownbourbon.com/:splat"
+  status = 301
+  force = true
